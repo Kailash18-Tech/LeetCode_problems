@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0039-combination-sum/) | Medium |
+| [0053-maximum-subarray](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0136-single-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Kailash18-Tech/LeetCode_problems/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
@@ -191,6 +192,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0022-generate-parentheses](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0022-generate-parentheses/) | Medium |
+| [0053-maximum-subarray](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0410-split-array-largest-sum/) | Hard |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 ## Backtracking
@@ -298,4 +300,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0202-happy-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0202-happy-number/) | Easy |
+## Divide and Conquer
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0053-maximum-subarray](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0053-maximum-subarray/) | Medium |
 <!---LeetCode Topics End-->
