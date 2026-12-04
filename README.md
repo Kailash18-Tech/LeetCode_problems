@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0202-happy-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0202-happy-number/) | Easy |
 | [0231-power-of-two](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0231-power-of-two/) | Easy |
 | [0507-perfect-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0507-perfect-number/) | Easy |
+| [0509-fibonacci-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0509-fibonacci-number/) | Easy |
 | [0728-self-dividing-numbers](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0728-self-dividing-numbers/) | Easy |
 | [3345-smallest-divisible-digit-product-i](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/3345-smallest-divisible-digit-product-i/) | Easy |
 ## Two Pointers
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0206-reverse-linked-list](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0206-reverse-linked-list/) | Easy |
 | [0231-power-of-two](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0231-power-of-two/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0234-palindrome-linked-list/) | Easy |
+| [0509-fibonacci-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0509-fibonacci-number/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0509-fibonacci-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0509-fibonacci-number/) | Easy |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/1493-longest-subarray-of-1s-after-deleting-one-element/) | Medium |
 ## Backtracking
 | Problem Name | Difficulty |
@@ -304,4 +307,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0053-maximum-subarray/) | Medium |
+## Memoization
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0509-fibonacci-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0509-fibonacci-number/) | Easy |
 <!---LeetCode Topics End-->
