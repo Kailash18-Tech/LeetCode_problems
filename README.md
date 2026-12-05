@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0137-single-number-ii](https://github.com/Kailash18-Tech/LeetCode_problems/tree/master/0137-single-number-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0153-find-minimum-in-rotated-sorted-array/) | Medium |
 | [0189-rotate-array](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0189-rotate-array/) | Medium |
+| [0198-house-robber](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0200-number-of-islands/) | Medium |
 | [0238-product-of-array-except-self](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0260-single-number-iii](https://github.com/Kailash18-Tech/LeetCode_problems/tree/master/0260-single-number-iii) |
@@ -202,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0022-generate-parentheses/) | Medium |
 | [0053-maximum-subarray](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0053-maximum-subarray/) | Medium |
 | [0062-unique-paths](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0062-unique-paths/) | Medium |
+| [0198-house-robber](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0198-house-robber/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0300-longest-increasing-subsequence/) | Medium |
 | [0410-split-array-largest-sum](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0410-split-array-largest-sum/) | Hard |
 | [0509-fibonacci-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0509-fibonacci-number/) | Easy |
