@@ -21,6 +21,6 @@ class Solution {
             curr.next = prev ;
             prev = curr ;
         }
-        return curr ;
+        return prev ;
     }
 }
