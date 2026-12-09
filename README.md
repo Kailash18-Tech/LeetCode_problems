@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0643-maximum-average-subarray-i](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0643-maximum-average-subarray-i/) | Easy |
 | [0682-baseball-game](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0682-baseball-game/) | Easy |
 | [0695-max-area-of-island](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0695-max-area-of-island/) | Medium |
+| [0724-find-pivot-index](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0724-find-pivot-index/) | Easy |
 | [0733-flood-fill](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0733-flood-fill/) | Easy |
 | [0739-daily-temperatures](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0739-daily-temperatures/) | Medium |
 | [0804-unique-morse-code-words](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0804-unique-morse-code-words/) | Easy |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0238-product-of-array-except-self](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0303-range-sum-query-immutable](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0303-range-sum-query-immutable/) | Easy |
 | [0410-split-array-largest-sum](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0410-split-array-largest-sum/) | Hard |
+| [0724-find-pivot-index](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0724-find-pivot-index/) | Easy |
 ## Linked List
 | Problem Name | Difficulty |
 | ------- | ------- |
