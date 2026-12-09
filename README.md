@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0039-combination-sum](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0039-combination-sum/) | Medium |
 | [0053-maximum-subarray](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0053-maximum-subarray/) | Medium |
+| [0066-plus-one](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0066-plus-one/) | Easy |
 | [0088-merge-sorted-array](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0088-merge-sorted-array/) | Easy |
 | [0136-single-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/Kailash18-Tech/LeetCode_problems/tree/master/0137-single-number-ii) |
@@ -53,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0009-palindrome-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0009-palindrome-number/) | Easy |
 | [0062-unique-paths](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0062-unique-paths/) | Medium |
+| [0066-plus-one](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0066-plus-one/) | Easy |
 | [0171-excel-sheet-column-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0171-excel-sheet-column-number/) | Easy |
 | [0189-rotate-array](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0189-rotate-array/) | Medium |
 | [0202-happy-number](https://github.com/Kailash18-Tech/LeetCode_problems/tree/main/0202-happy-number/) | Easy |
