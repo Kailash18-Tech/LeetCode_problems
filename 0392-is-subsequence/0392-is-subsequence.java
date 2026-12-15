@@ -8,12 +8,9 @@ class Solution {
 
             if( s.charAt(sPtr) == t.charAt(tPtr) ){
                 sPtr++;
-                tPtr++;
             }
-            else
-                tPtr++ ;
+            tPtr++ ;
         }
-        System.out.print(sPtr) ;
         return sPtr == s.length()?true:false ;
     }
 }
